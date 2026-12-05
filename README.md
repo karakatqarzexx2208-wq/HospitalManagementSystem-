@@ -1,6 +1,6 @@
 # Hospital Management System (MedCore Clinic)
 
-- **Студент:** Асатай Дәурен
+- **Студент:** Қайырбек Қарақат Қайратқызы
 - **Университет:** ALT University
 - **Топ:** ПИИТ-25-1К
 - **ДҚБЖ:** PostgreSQL + pgAdmin
